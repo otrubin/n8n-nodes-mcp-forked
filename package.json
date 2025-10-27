@@ -1,5 +1,5 @@
 {
-	"name": "n8n-nodes-mcp",
+	"name": "n8n-nodes-mcp-forked",
 	"version": "0.1.29",
 	"description": "MCP nodes for n8n ",
 	"keywords": [
@@ -14,12 +14,12 @@
 	"license": "MIT",
 	"homepage": "",
 	"author": {
-		"name": "Jd Fiscus",
-		"email": "jd@nerding.io"
+		"name": "Oleg Trubin",
+		"email": "otrubin@gmail.com"
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/nerding-io/n8n-nodes-mcp.git"
+		"url": "https://github.com/otrubin/n8n-nodes-mcp-forked.git"
 	},
 	"main": "index.js",
 	"scripts": {

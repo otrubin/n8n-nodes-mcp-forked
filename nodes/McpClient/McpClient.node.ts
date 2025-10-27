@@ -227,7 +227,7 @@ export class McpClient implements INodeType {
 				// Parse headers
 				let headers: Record<string, string> = {};
 				if (httpCredentials.headers) {
-					const headerLines = (httpCredentials.headers as string).split('\n');
+					const headerLines = (httpCredentials.headers as string).split(',');
 					for (const line of headerLines) {
 						const equalsIndex = line.indexOf('=');
 						// Ensure '=' is present and not the first character of the line
